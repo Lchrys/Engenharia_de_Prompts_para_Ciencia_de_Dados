@@ -13,19 +13,19 @@ Nota que vai no documento:
 **V1** (`ex17_v1.png`), frase simples:
 
 ```
-Uma capa de relatório sobre segurança de dados de uma empresa, sem nenhum texto escrito na imagem.
+Imagem para a capa de um relatório interno sobre como a empresa protege seus dados, sem letras nem números.
 ```
 
 **V2** (`ex17_v2.png`), V1 mais meio e estilo:
 
 ```
-Uma capa de relatório sobre segurança de dados de uma empresa, sem nenhum texto escrito na imagem. Ilustração vetorial em estilo corporativo moderno, com formas planas e traços limpos.
+Imagem para a capa de um relatório interno sobre como a empresa protege seus dados, sem letras nem números. Faça como uma ilustração isométrica em 3D, em estilo corporativo minimalista.
 ```
 
 **V3** (`ex17_v3.png`), V2 mais composição, iluminação, paleta e proporção:
 
 ```
-Uma capa de relatório sobre segurança de dados de uma empresa, sem nenhum texto escrito na imagem. Ilustração vetorial em estilo corporativo moderno, com formas planas e traços limpos. Composição: um grande escudo com um cadeado no centro inferior, ligado a servidores por linhas de rede, com o terço superior livre. Iluminação suave vinda do alto à esquerda, com brilho discreto no escudo. Paleta: azul-marinho, ciano e branco, com um único detalhe em laranja. Proporção vertical 2:3.
+Imagem para a capa de um relatório interno sobre como a empresa protege seus dados, sem letras nem números. Faça como uma ilustração isométrica em 3D, em estilo corporativo minimalista. Composição: um servidor no terço inferior, coberto por uma cúpula transparente de proteção, com os dois terços de cima livres. Luz suave vinda da esquerda, com sombras curtas. Paleta: verde-petróleo e cinza-claro, com um único ponto em âmbar. Formato vertical, proporção 2:3.
 ```
 
 Confira em cada imagem se apareceu alguma letra ou número. Se aparecer, gere de novo e anote o que aconteceu.

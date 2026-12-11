@@ -1,0 +1,10 @@
+flowchart LR
+    U["Interface do usuário<br/>(analista pergunta)"] --> S["Servidor da<br/>aplicação"]
+    S --> E["Validação<br/>da entrada"]
+    E --> D[("Fonte dos dados<br/>tabela de vendas")]
+    D -->|pergunta + totais| L["Chamada ao<br/>LLM por API"]
+    K["Chave da API<br/>variável de ambiente<br/>no servidor"] -.-> L
+    L --> V["Validação<br/>da saída"]
+    V --> R["Interface do usuário<br/>(resposta ou aviso)"]
+    E -.->|entrada recusada| R
+    L -.->|fora do ar ou mais de 30 s| R
