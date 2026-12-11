@@ -1,4 +1,4 @@
-# Anexo — Uso de IA
+# Anexo: Uso de IA
 
 AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Período de uso: 08 a 10/12/2026.
 
@@ -11,7 +11,7 @@ AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Pe
 | GPT-5.4 mini e GPT-5.4 nano (API da OpenAI) | Exercício 3 | Comparação de dois tamanhos |
 | MoritzLaurer/mDeBERTa-v3-base-mnli-xnli | Exercício 10 | Classificação zero-shot (NLI) |
 | Gerador de imagens do ChatGPT (plano gratuito) | Exercício 17 | Três imagens, no lugar do DALL·E, descontinuado |
-| Stable Diffusion XL, via diffusers 0.43.0 no Colab | Exercício 19 | Quatro imagens |
+| Stable Diffusion XL, via diffusers 0.43.0 no Colab | Exercícios 18 e 19 | Três imagens no 18 (no lugar do Midjourney, sem plano gratuito, como o professor liberou) e quatro no 19 |
 | Mermaid (não é IA) | Exercício 12 | Desenho do diagrama, a partir do código escrito pelo Claude |
 
 ## 2. O que foi feito pela IA
@@ -279,6 +279,15 @@ V2: V1 + Faça como uma ilustração isométrica em 3D, em estilo corporativo mi
 
 ```text
 V3: V2 + Composição: um servidor no terço inferior, coberto por uma cúpula transparente de proteção, com os dois terços de cima livres. Luz suave vinda da esquerda, com sombras curtas. Paleta: verde-petróleo e cinza-claro, com um único ponto em âmbar. Formato vertical, proporção 2:3.
+```
+
+### Exercício 18 (Stable Diffusion XL)
+
+```text
+a freshly brewed cup of coffee resting on a rustic wooden table, editorial photography
+P1: 1024 x 1024, CFG 5
+P2: 896 x 1120, CFG 9
+P3: P2 + prompt negativo: spoon, coffee beans, hands, text, watermark
 ```
 
 ### Exercício 19 (Stable Diffusion XL)
