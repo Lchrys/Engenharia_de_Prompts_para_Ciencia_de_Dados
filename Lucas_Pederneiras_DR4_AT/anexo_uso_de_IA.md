@@ -11,32 +11,14 @@ AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Pe
 | Qwen2.5 3B e 7B (modelos abertos, via Ollama no Colab) | Exercício 3 | Comparação de dois tamanhos |
 | MoritzLaurer/mDeBERTa-v3-base-mnli-xnli | Exercício 10 | Classificação zero-shot (NLI) |
 | Gerador de imagens do ChatGPT (plano gratuito) | Exercício 17 | Três imagens, no lugar do DALL·E, descontinuado |
-| Stable Diffusion XL, via diffusers 0.43.0 no Colab | Exercícios 18 e 19 | Três imagens no 18 (no lugar do Midjourney, sem plano gratuito, como o professor liberou) e quatro no 19 |
+| Stable Diffusion XL, via diffusers 0.43.0 no Colab | Exercícios 18 e 19 | Três imagens no 18 (no lugar do Midjourney, sem plano gratuito) e quatro no 19 |
 | Mermaid (não é IA) | Exercício 12 | Desenho do diagrama, a partir do código escrito pelo Claude |
 
 ## 2. O que foi feito pela IA
 
 O código do caderno, inclusive as funções validar_entrada e validar_saida do exercício 9, foi escrito pelo Claude. Os textos de resposta e de análise, incluindo o exercício 1, também foram redigidos por ele, a partir das saídas obtidas. O aluno forneceu o enunciado, as rubricas, o CSV e o vídeo, decidiu o rumo do trabalho e fez a revisão.
 
-## 3. Pedidos feitos ao assistente
-
-Principais mensagens do aluno ao Claude, copiadas como foram escritas:
-
-- veja e entenda o enunciado e rebricas em [pasta do AT]
-- Sim, começar caderno
-- feito: Colocar o comentarios_campanha_instagram.csv (aulas 12 a 14) na pasta do AT. inclusive coloquei o notebook da aula 14 como referencia
-- pode começar de 1 a 5
-- quero código nível junior e uma célula no inicio do notebook com todos os imports
-- pode escrever
-- 1. o diagrama pode ser feito com mermaid
-- e esse? https://www.youtube.com/watch?v=qYNweeDHiyU
-- faça o 17
-- e outra coisa , os prompts são simplesmente um copia e cola do enunciado, não quero isso
-- rode o 19 pelo meu chrome
-- sim, passe as respostas para o caderno
-- escreva o anexo de uso de IA e uma mensagem para o professor perguntando
-
-## 4. Prompts enviados aos modelos
+## 3. Prompts enviados aos modelos
 
 Os prompts com `{chaves}` recebem o conteúdo do exercício na execução. As respostas estão no caderno.
 
