@@ -6,7 +6,7 @@ AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Pe
 
 | Ferramenta | Onde foi usada | Para quê |
 |---|---|---|
-| Claude (Claude Code, da Anthropic), modelo Claude Sonnet 5.5 | Código do caderno | Ajudou a escrever o código. Revisei tudo o que ele produziu. |
+| Claude (Claude Code, da Anthropic), modelo Claude Sonnet 5.5 | Código do caderno, exceto o código do exercício 9 | Ajudou a escrever o código. Revisei o código que ele escreveu. |
 | GPT-6 Luna (API da OpenAI) | Exercícios 5 a 10 e 13 a 16 | Modelo que respondeu aos prompts do caderno e do exercício 5 |
 | Qwen2.5 3B e 7B (modelos abertos, via Ollama no Colab) | Exercício 3 | Comparação de dois tamanhos |
 | MoritzLaurer/mDeBERTa-v3-base-mnli-xnli | Exercício 10 | Classificação zero-shot (NLI) |
@@ -16,7 +16,7 @@ AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Pe
 
 ## 2. O que foi feito pela IA
 
-Escrevi o código do caderno junto com o Claude e revisei a parte que ele fez. O exercício 1, as análises, os rótulos e o diagrama do exercício 12 são meus. Também forneci o CSV e o vídeo.
+Escrevi o código do caderno junto com o Claude, exceto o código do exercício 9, que é de minha autoria, e revisei o código que ele escreveu. O exercício 1, as análises, os rótulos e o diagrama do exercício 12 também são de minha autoria. Usei o CSV fornecido nas aulas e o vídeo, que pesquisei e conferi.
 
 ## 3. Prompts enviados aos modelos
 
