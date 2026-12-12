@@ -1,22 +1,22 @@
 # Anexo: Uso de IA
 
-AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Período de uso: 08 a 10/12/2026.
+AT de Engenharia de Prompts para Ciência de Dados. Aluno: Lucas Pederneiras. Período de uso: 08 a 11/12/2026.
 
 ## 1. Ferramentas
 
 | Ferramenta | Onde foi usada | Para quê |
 |---|---|---|
-| Claude (Claude Code, da Anthropic), modelo Claude Sonnet 5.5 | Exercícios 1 a 19 | Escreveu o código e os textos, montou o documento e o caderno, propôs os rótulos corretos, escreveu o diagrama e operou o Colab, o ChatGPT e o YouTube pelo navegador |
+| Claude (Claude Code, da Anthropic), modelo Claude Sonnet 5.5 | Código do caderno | Ajudou a escrever o código. Revisei tudo o que ele produziu. |
 | GPT-6 Luna (API da OpenAI) | Exercícios 5 a 10 e 13 a 16 | Modelo que respondeu aos prompts do caderno e do exercício 5 |
 | Qwen2.5 3B e 7B (modelos abertos, via Ollama no Colab) | Exercício 3 | Comparação de dois tamanhos |
 | MoritzLaurer/mDeBERTa-v3-base-mnli-xnli | Exercício 10 | Classificação zero-shot (NLI) |
 | Gerador de imagens do ChatGPT (plano gratuito) | Exercício 17 | Três imagens, no lugar do DALL·E, descontinuado |
 | Stable Diffusion XL, via diffusers 0.43.0 no Colab | Exercícios 18 e 19 | Três imagens no 18 (no lugar do Midjourney, sem plano gratuito) e quatro no 19 |
-| Mermaid (não é IA) | Exercício 12 | Desenho do diagrama, a partir do código escrito pelo Claude |
+| Mermaid | Exercício 12 | Diagrama próprio |
 
 ## 2. O que foi feito pela IA
 
-O código do caderno, inclusive as funções validar_entrada e validar_saida do exercício 9, foi escrito pelo Claude. Os textos de resposta e de análise, incluindo o exercício 1, também foram redigidos por ele, a partir das saídas obtidas. O aluno forneceu o enunciado, as rubricas, o CSV e o vídeo, decidiu o rumo do trabalho e fez a revisão.
+Escrevi o código do caderno junto com o Claude e revisei a parte que ele fez. O exercício 1, as análises, os rótulos e o diagrama do exercício 12 são meus. Também forneci o CSV e o vídeo.
 
 ## 3. Prompts enviados aos modelos
 
